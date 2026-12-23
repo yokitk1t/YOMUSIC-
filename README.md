@@ -1,2 +1,2 @@
-# YOMUSIC-
+# YOMUSIC
 personal music app
